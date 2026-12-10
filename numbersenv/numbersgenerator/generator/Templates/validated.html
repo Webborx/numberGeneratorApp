@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'numbersgen.css' %}"> 
+
+</head>
+<body>
+
+    <h1>🧠 WEBBORX VALIDATOR TERMINAL</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>📞 Number</th>
+                <th>📡 Carrier</th>
+                <th>📱 linetype</th>
+                <th>🗺️ Region</th>
+                <th>🌐 Country</th>
+                <th>✅valid</th>
+                <th>🌐 C-code</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in validated_numbers %}
+            <tr>
+                <td>{{ item.number }}</td>
+                <td>{{ item.carrier }}</td>
+                <td>{{ item.line_type }}</td>
+                <td>{{ item.location }}</td>
+                <td>{{ item.country_name }}</td>
+                <td>{{item.valid}}</td>
+                <td>{{item.country_code}}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="footer blink">System Log: Validation Complete ✅</div>
+
+    <p>NOTE: this is only meant for educational purpose 
+        and numbers might not be validated at the time of your testing due
+         to Api limit as this is only meant for demostration purpose.</p>
+
+
+
+
+
+
+    <button onclick="copyToClipboard()" style="margin-top: 20px;">📋 Copy Validated Numbers</button>
+
+<script>
+function copyToClipboard() {
+    let text = '';
+    document.querySelectorAll('tbody tr').forEach(row => {
+        const cols = Array.from(row.children).map(col => col.innerText).join(' | ');
+        text += cols + '\n';
+    });
+
+    navigator.clipboard.writeText(text).then(() => {
+        alert('Validated numbers copied to clipboard!');
+    }).catch(err => {
+        alert('Failed to copy: ' + err);
+    });
+}
+</script>
+
+
+</body>
+
+
+
+
+</html>
+
+    
+</body>
+</html>

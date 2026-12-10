@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>generator</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'numbersgen.css' %}"> 
+
+</head>
+<body>
+    
+    <form method="post" enctype="multipart/form-data" > 
+        {% csrf_token %}
+     <div class="container1" >
+        <nav class="web7">
+           <h1> <span class="webname">WEBBORX</span> world, enjoy the realness of our generator</h1>
+            
+        </nav>
+        <div class="form1">
+            
+                <p class="p1">how many numbers would you like to generate: <input type="number" id="inputnumb"  name="inputnumb" required> </p> 
+                
+
+                <h2> country code to generate: <input type="number" name="countrycode"  required></h2>
+                <ul>
+                    <li>us = +1</li>
+                  
+                    
+                </ul>
+
+        </div>
+
+        <div class="divareacode">
+            <h2> Area code to generate: <input type="text" name="Areacode" required></h2>
+            <ul>
+                <!-- <li>Alabama:</li>
+                <li>Alaska:</li> -->
+                <li>Arizona:480</li>
+                <li>Arkanas:907</li>
+                <li>California:209<br/>
+                </li>
+                <li>Colorado:303</li>
+                <li>Connecticut:203</li>
+                <li>Deleware:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>D colombia:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Florida:<span style="color: red;">NOT AVAILABLE</span><br/>
+                </li>
+                <li>Georgia:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Hawaii:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Idaho:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Illinois:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Indiana:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Iowa:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Kansas:<span style="color: red;">NOT AVAILABLE</span> </li>
+                <li>Kentucky:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>lousiana:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Maine:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>ohio:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Mitchigan:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Maryland:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>wisconsin:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Minnesota:<span style="color: red;">NOT AVAILABLE</span></li>
+                <li>Los angeles:<span style="color: red;">NOT AVAILABLE</span></li>
+                
+            </ul>
+            <button class="button" type="submit">Generate</button>
+
+        </div>
+
+    </form>
+        <!-- <div class="namedesign">
+            <span class="w">W</span>
+            <span class="e">E</span>
+            <span class="b">BBORX</span>
+            
+
+        </div> -->
+        
+
+        
+
+    </div>
+
+    
+</body>
+</html>

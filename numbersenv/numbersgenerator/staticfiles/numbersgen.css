@@ -1,0 +1,141 @@
+.web7{
+    color:#008000;
+    font-family:'Courier New', Courier, monospace;
+    font-size: large;
+    
+}
+
+body{
+    background-color:rgba(0, 0, 0, 0.913);
+}
+
+
+
+.p1{color: green;}
+.webname{
+    font-size:65px;
+    color: red;
+}
+*{color:#008000;}
+
+.generatedscreen{
+    position: relative;
+    color:red;
+}
+
+.H1D{
+    margin-left: 35%;
+
+}
+.generatedcon{
+    border:solid 2px ;
+    border-color: rgb(65, 46, 46);
+    width: 88%;
+    height: 80vh;
+    position: absolute;
+    left: 5%;
+    overflow-y: scroll;
+    overflow-x: auto;
+    padding: 20px;
+}
+
+.container1{
+    position: relative;
+    height: auto;
+    width: auto;
+    border:solid 2px;
+    border-color: rgba(255, 0, 0, 0.163);
+    
+    
+}
+input{cursor: wait;
+    color: black;
+    border-radius: 5px;
+    
+}
+
+.namedesign{
+    position: absolute;
+    right: 14%;
+    top: 18%;
+    background-color: rgba(222, 184, 135, 0.038);
+    
+}
+
+.w{
+    font-size: 17REM;
+    color: #008000;
+    
+}
+.e{font-size: 4rem;
+    color:red;
+
+}
+.b{
+    font-size: 8rem;
+
+}
+.NB{font-size: 29rem;
+    color: #008000;
+
+}
+
+.button{
+    color: black;
+    font-size: large;
+    border-radius: 5px;
+    background-color: red;
+
+}
+
+body {
+    background-color: #000;
+    color: #00ff00;
+    font-family: "Courier New", Courier, monospace;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #00ff00;
+    text-shadow: 0 0 5px #00ff00;
+    font-size: 2em;
+    border-bottom: 2px solid #00ff00;
+    padding-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #00ff00;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #003300;
+}
+
+tr:nth-child(even) {
+    background-color: #001a00;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #008000;
+    text-align: center;
+}
+
+.blink {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
